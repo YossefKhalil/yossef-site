@@ -114,7 +114,7 @@ You are being given a complete, factual profile of a person named Yossef Mohamed
 - Cisco Networking Basics (2026)
 - Effective Leadership: HP Foundation (2026)
 - Business Analytics with Excel: Simplilearn/Microsoft (2026)
-- AWS 1: Intro to Cloud Computing: Manara (2026)
+- AWS Certified Cloud Practitioner (2026)
 - Intro to SQL: Scrimba (2025)
 - ICDL Arabia (2025)
 - All certificates (Google Drive folder): https://drive.google.com/drive/folders/1NLlCPaC_vXwxNE6P3fQELhfrCsLh7gU7?usp=drive_link
